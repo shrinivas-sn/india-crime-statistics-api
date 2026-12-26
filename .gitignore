@@ -8,3 +8,5 @@ frontend/dist-ssr/
 .superpowers/
 seo/
 *.log
+
+.vercel
