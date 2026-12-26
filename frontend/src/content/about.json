@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India Crime Statistics API exists: checked official NCRB tables from data.gov.in with row-level provenance, who built it, and how to report issues.",
+  "problem": "The National Crime Records Bureau publishes hundreds of separate tables on data.gov.in, some requiring API keys and careful column checks to ensure table titles match their contents. Researchers and developers often cannot trace figures back to the exact source table.",
+  "whyBuilt": "I built this API so developers can query checked NCRB tables with resource IDs and source URLs attached to every row. It reports recorded cases only, with no safety scores or cross-table totals.",
+  "audiences": [
+    "Public-policy and legal researchers",
+    "Data journalists and civic-tech developers",
+    "Students working with Indian statistical tables"
+  ],
+  "howMade": "Only tables whose columns match their title and whose figures check out against published NCRB reports are listed in ingest/tables.js and fetched from data.gov.in using a server-side key. Each record keeps state_original alongside a normalised state name and carries its resource_id and source_url.",
+  "updated": "2026-12-26"
+}
