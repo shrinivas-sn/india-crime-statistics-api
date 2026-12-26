@@ -1,0 +1,63 @@
+{
+  "manifest_version": 1,
+  "slug": "india-crime-statistics",
+  "name": "India Crime Statistics API",
+  "one_liner": "Free, keyless REST API serving checked official National Crime Records Bureau (NCRB) tables from data.gov.in with row-level provenance.",
+  "category": "Government",
+  "repo": "https://github.com/shrinivas-sn/india-crime-statistics-api",
+  "source": {
+    "name": "National Crime Records Bureau (NCRB) via data.gov.in",
+    "url": "https://www.data.gov.in/Godl",
+    "license": "Government Open Data License - India (GODL), https://www.data.gov.in/Godl"
+  },
+  "not_provided": [
+    "Safety scores, state rankings, or risk ratings",
+    "Cross-table totals (crime families overlap and must never be added across tables)",
+    "Unverified tables whose columns were not checked against their title",
+    "Actual crime incidence (NCRB reports recorded cases only)",
+    "Crimes against women and city-level routes (not yet verified and ingested)"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
+  },
+  "deploy": {
+    "portal_url": "https://india-crime-statistics-api.vercel.app",
+    "api_base_url": "https://india-crime-statistics-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/about", "base": "portal", "kind": "page" },
+    { "path": "/v1/states", "base": "api", "kind": "api" },
+    { "path": "/v1/cybercrime", "base": "api", "kind": "api" },
+    { "path": "/v1/missing-persons", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
+  "submission": {
+    "terms": ["NCRB", "India crime statistics", "cybercrime India", "missing persons India", "GODL"],
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": null,
+        "row": {
+          "title": "India Crime Statistics",
+          "url": "https://india-crime-statistics-api.vercel.app/docs",
+          "description": "Checked official NCRB cybercrime and missing-persons tables with provenance",
+          "category": "Government",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
+  }
+}
