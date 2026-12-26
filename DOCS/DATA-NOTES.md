@@ -13,3 +13,6 @@
 - `https://indiandataproject.org/data/crime/2025-26/cybercrime.json` → HTTP 200
 - `https://indiandataproject.org/data/crime/2025-26/summary.json` → HTTP 200
 Gap on missing persons and city-level tables holds.
+
+## Live ingest check (26/12/2026)
+Ingested 39 rows per table. All research values match: AP fraud 1334, total 2341; Arunachal fraud 20; AP 2020 missing 5484, traced 5193.

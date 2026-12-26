@@ -6,14 +6,14 @@
       "resource_id": "2565c1b6-f729-48f6-a67b-55d83a2a166c",
       "title": "State/UT-wise Cyber Crime Cases Classified by Motives during 2023",
       "year": 2023,
-      "ingested": false
+      "ingested": true
     },
     {
       "family": "missing-persons",
       "resource_id": "416c7682-95d1-4a64-b997-26d131d154aa",
       "title": "State/UT-wise Number of Women Reported Missing and Traced during 2020 to 2023",
       "year": 2023,
-      "ingested": false
+      "ingested": true
     }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "name": "India Crime Statistics API",
+  "latest_fetched_at": "2026-12-26T14:42:50.264Z",
+  "fetched_date": "2026-12-26",
+  "states_count": 36,
+  "families": {
+    "cybercrime": {
+      "resource_id": "2565c1b6-f729-48f6-a67b-55d83a2a166c",
+      "title": "State/UT-wise Cyber Crimes Motives during 2023",
+      "source_url": "https://api.data.gov.in/resource/2565c1b6-f729-48f6-a67b-55d83a2a166c",
+      "updated_date": "2026-07-14T14:01:44Z",
+      "count": 39,
+      "year": 2023,
+      "sha256": "9da2c345098c1e264d4478828e58489a29dc6d436a1f91242db23716978231fb"
+    },
+    "missing-persons": {
+      "resource_id": "416c7682-95d1-4a64-b997-26d131d154aa",
+      "title": "State/UT-wise Number of Missing and Traced Women (Above 18 years) as per National Crime Records Bureau (NCRB) from 2020 to 2023",
+      "source_url": "https://api.data.gov.in/resource/416c7682-95d1-4a64-b997-26d131d154aa",
+      "updated_date": "2026-10-14T18:04:27Z",
+      "count": 39,
+      "year": 2023,
+      "sha256": "7dbc9786409e6a307da134d31169607f26fcb2672f475991b040e4806f943484"
+    }
+  },
+  "source": {
+    "name": "National Crime Records Bureau (NCRB) via data.gov.in",
+    "url": "https://www.data.gov.in/Godl",
+    "license": "Government Open Data License - India (GODL)"
+  },
+  "note": "Recorded cases, not actual crime. Do not add figures across tables."
+}
