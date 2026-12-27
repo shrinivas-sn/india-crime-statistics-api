@@ -26,6 +26,7 @@ export function writeSeoAndGeoFiles(distDir, siteUrl, routes) {
     '',
     `Maintainer: ${IDENTITY.person.name} (${IDENTITY.person.url})`,
     `Source code: ${IDENTITY.project.repo}`,
+    `About: ${siteUrl}/about`,
     '',
   ].join('\n');
   const full = [llms, '## Detailed Reference', ...API_ENDPOINTS.map((ep) => `### ${ep.method} ${ep.path}\n${ep.summary}\n${ep.query}`)].join('\n\n') + '\n';
