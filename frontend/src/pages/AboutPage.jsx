@@ -42,7 +42,7 @@ export default function AboutPage() {
             <p className="muted" style={{ marginTop: '0.75rem', marginBottom: 0, fontSize: '0.875rem' }}>{'Backup email: '}<a href={`mailto:${contact.secondaryEmail}`}>{contact.secondaryEmail}</a></p>
           </div>
         </section>
-        {portfolio.length > 0 && (<section id="more-apis" className="section"><h2>{`More free India data APIs by ${person.name}`}</h2><ul className="plain">{portfolio.map((p) => <li key={p.portal}><a href={p.portal}>{p.name}</a> — {p.oneLiner}</li>)}</ul></section>)}
+        {portfolio.length > 0 && (<section id="more-apis" className="section"><h2>{`More free India data APIs by ${person.name}`}</h2><ul className="plain">{portfolio.map((p) => <li key={p.portal}><a href={p.portal}>{p.name}</a> — {p.oneLiner}{p.category ? ` (${p.category})` : ''}</li>)}</ul></section>)}
         <p className="about-updated muted">{`Last updated: ${about.updated}`}</p>
       </article>
     </div>
