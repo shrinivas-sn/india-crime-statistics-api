@@ -34,7 +34,7 @@ export const GUIDES = [
   },
   {
     id: 'criminal-codes-2024-break',
-    title: 'Handling the 2024 criminal-code transition',
+    title: 'The 2024 criminal-code transition',
     summary: 'How records from 2024 onward are flagged with new_criminal_codes: true.',
     date: '2026-12-26',
     modified: '2026-12-26',
